@@ -1,21 +1,10 @@
 ### Bem vindo
 
-- 💼Trabalho atualmente como desenvolvedor frontend react.
-<div>
-    <a href="https://github.com/anuraghazra/github-readme-stats">
-        <img height=200 align="center"
-            src="https://github-readme-stats.vercel.app/api?username=matheusFPZ&theme=transparent" />
-    </a>
-    <a href="https://github.com/anuraghazra/convoychat">
-        <img height=200 align="right"
-            src="https://github-readme-stats.vercel.app/api/top-langs?username=matheusFPZ&layout=compact&langs_count=8&card_width=320&theme=transparent" />
-    </a>
-</div>
-<H2></H2>
+- Full Stack Developer.
 
 <div align="center"><br>
 <!--     <img align="left" height="250" alt="codando" src="code.gif"> -->
-    <div> <H1>Tecnologias</H1>
+    <div> <H1>Stack</H1>
           <img align="center" height="30" width="40" alt="maria"
         src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mariadb/mariadb-original.svg">
         <img align="center" height="30" width="40" alt="oracle"
